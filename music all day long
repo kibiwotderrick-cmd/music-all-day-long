@@ -1,1 +1,2 @@
 https://github.com/kibiwotderrick-cmd/music-all-day-long.git
+echo  "# music all day long"   >>README .md git init git add README .md git commit "
